@@ -5,7 +5,7 @@
       "ok": true,
       "checked": "2026-11-29",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605371 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-11-29",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40529 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40595 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -38,10 +38,10 @@
       "diag": "/tr/duyuru -> HTTP 200, 94276 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-11-29",
-      "found": 4,
-      "diag": "/destekler -> HTTP 200, 56294 byte HTML, 161 link, 5 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\"))"
     },
     "ua_erasmus": {
       "ok": true,
@@ -56,10 +56,10 @@
       "diag": "/ -> HTTP 200, 2457466 byte HTML, 123 link, 82 olası duyuru"
     },
     "sivil_dusun": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 12124 byte HTML, 0 link, 0 olası duyuru"
+      "found": 25,
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153312 byte HTML, 92 link, 28 olası duyuru"
     },
     "stgm": {
       "ok": false,
@@ -74,16 +74,16 @@
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
     },
     "istka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12127 byte HTML, 0 link, 0 olası duyuru | /tr/basvuru-cagrilari -> HTTP 200, 12068 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12212 byte HTML, 0 link, 0 olası duyuru"
+      "found": 24,
+      "diag": "/destekler -> HTTP 404 | /tr/basvuru-cagrilari -> HTTP 404 | /duyurular -> HTTP 200, 134648 byte HTML, 127 link, 60 olası duyuru"
     },
     "ankaraka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 12105 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12077 byte HTML, 0 link, 0 olası duyuru"
+      "found": 72,
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54723 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -92,10 +92,10 @@
       "diag": "/destekler -> HTTP 200, 74714 byte HTML, 55 link, 21 olası duyuru"
     },
     "bebka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12173 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12067 byte HTML, 0 link, 0 olası duyuru"
+      "found": 28,
+      "diag": "/destekler -> HTTP 200, 147464 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 278164 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
@@ -104,76 +104,76 @@
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/tr/guncel-destekler -> HTTP 200, 12146 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> HTTP 200, 12164 byte HTML, 0 link, 0 olası duyuru"
+      "found": 20,
+      "diag": "/tr/guncel-destekler -> HTTP 200, 36454 byte HTML, 105 link, 45 olası duyuru"
     },
     "baka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12105 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12181 byte HTML, 0 link, 0 olası duyuru"
+      "found": 1,
+      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35619 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler/destekler -> HTTP 200, 12179 byte HTML, 0 link, 0 olası duyuru | /medya/guncel-duyurular -> HTTP 200, 12132 byte HTML, 0 link, 0 olası duyuru"
+      "found": 76,
+      "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
       "ok": false,
       "checked": "2026-11-29",
       "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 12183 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler/guncel-destek-programlari -> HTTP 404"
     },
     "oka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12103 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12110 byte HTML, 0 link, 0 olası duyuru"
+      "found": 45,
+      "diag": "/ -> HTTP 200, 123251 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/acik-destekler -> HTTP 200, 12115 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12120 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12057 byte HTML, 0 link, 0 olası duyuru"
+      "found": 21,
+      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 247756 byte HTML, 136 link, 53 olası duyuru"
     },
     "oran": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12165 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12206 byte HTML, 0 link, 0 olası duyuru"
+      "found": 77,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108085 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12182 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12207 byte HTML, 0 link, 0 olası duyuru"
+      "found": 3,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 482747 byte HTML, 644 link, 180 olası duyuru"
     },
     "gmka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/acik-destek-programlari -> HTTP 200, 12134 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12061 byte HTML, 0 link, 0 olası duyuru"
+      "found": 40,
+      "diag": "/acik-destek-programlari -> HTTP 200, 71675 byte HTML, 95 link, 52 olası duyuru"
     },
     "geka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12140 byte HTML, 0 link, 0 olası duyuru | /tr/basvurusu-devam-eden-destekler -> HTTP 200, 12158 byte HTML, 0 link, 0 olası duyuru"
+      "found": 132,
+      "diag": "/ -> HTTP 200, 216611 byte HTML, 361 link, 215 olası duyuru"
     },
     "ika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12185 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12155 byte HTML, 0 link, 0 olası duyuru"
+      "found": 2,
+      "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37147 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 12112 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12230 byte HTML, 0 link, 0 olası duyuru"
+      "found": 60,
+      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 32620 byte HTML, 139 link, 90 olası duyuru"
     },
     "zafer": {
       "ok": true,
@@ -182,46 +182,46 @@
       "diag": "/destekler -> HTTP 200, 261963 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12237 byte HTML, 0 link, 0 olası duyuru | /haberler -> HTTP 200, 12131 byte HTML, 0 link, 0 olası duyuru"
+      "found": 51,
+      "diag": "/destekler -> HTTP 200, 29060 byte HTML, 147 link, 85 olası duyuru"
     },
     "kuzka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/ -> HTTP 200, 12093 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12125 byte HTML, 0 link, 0 olası duyuru"
+      "found": 115,
+      "diag": "/ -> HTTP 200, 913082 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/home -> HTTP 200, 12153 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12137 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12166 byte HTML, 0 link, 0 olası duyuru"
+      "found": 126,
+      "diag": "/home -> HTTP 200, 101745 byte HTML, 196 link, 135 olası duyuru"
     },
     "serka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12135 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12121 byte HTML, 0 link, 0 olası duyuru"
+      "found": 145,
+      "diag": "/destekler -> HTTP 200, 61685 byte HTML, 256 link, 198 olası duyuru"
     },
     "daka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12211 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12170 byte HTML, 0 link, 0 olası duyuru"
+      "found": 28,
+      "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12176 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12160 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12069 byte HTML, 0 link, 0 olası duyuru"
+      "found": 65,
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 66598 byte HTML, 167 link, 73 olası duyuru"
     },
     "dika": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-11-29",
-      "found": 0,
-      "diag": "/destekler -> HTTP 200, 12110 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12090 byte HTML, 0 link, 0 olası duyuru"
+      "found": 27,
+      "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
@@ -239,7 +239,7 @@
       "ok": true,
       "checked": "2026-11-29",
       "found": 67,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16162 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 376305 byte HTML, 267 link, 195 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16162 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 377049 byte HTML, 269 link, 195 olası duyuru"
     },
     "gsb": {
       "ok": true,
@@ -34008,6 +34008,15 @@
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
       "first_seen": "2026-11-28"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/forest-ortakligi-doktora-forumu-7-aralikta-genc-arastirmacilar-bulusuyor": {
+      "title": "Forest Ortaklığı Doktora Forumu: 7 Aralık’ta Genç Araştırmacılar Buluşuyor!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/forest-ortakligi-doktora-forumu-7-aralikta-genc-arastirmacilar-bulusuyor",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-11-29"
     }
   }
 }
