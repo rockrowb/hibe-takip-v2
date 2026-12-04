@@ -5,7 +5,7 @@
       "ok": true,
       "checked": "2026-12-04",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605371 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -113,7 +113,7 @@
       "ok": true,
       "checked": "2026-12-04",
       "found": 1,
-      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35574 byte HTML, 94 link, 44 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35563 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-04",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262000 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262043 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-04",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913070 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913038 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -239,13 +239,13 @@
       "ok": true,
       "checked": "2026-12-04",
       "found": 67,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 376136 byte HTML, 269 link, 195 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 376088 byte HTML, 269 link, 195 olası duyuru"
     },
     "gsb": {
       "ok": true,
       "checked": "2026-12-04",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54203 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54385 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "items": {
@@ -34544,6 +34544,26 @@
       "on_tarihler": [],
       "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
       "source_id": "oka",
+      "first_seen": "2026-12-04"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7423/781-Milyon-Liralik-Destekleme-Odemesi-Hesaplara-Aktariliyor": {
+      "title": "781 MİLYON LİRALIK DESTEKLEME ÖDEMESİ HESAPLARA AKTARILIYOR",
+      "url": "https://www.tarimorman.gov.tr/Haber/7423/781-Milyon-Liralik-Destekleme-Odemesi-Hesaplara-Aktariliyor",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2026-12-04"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305592-bakan-baktan-abdullah-ozturk-ve-ebru-acer-icin-tebrik-mesaji": {
+      "title": "BAKAN BAK’TAN ABDULLAH ÖZTÜRK VE EBRU ACER İÇİN TEBRİK MESAJI19.11.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305592-bakan-baktan-abdullah-ozturk-ve-ebru-acer-icin-tebrik-mesaji",
+      "date": "2026-11-19",
+      "on_tarihler": [
+        "2026-11-19"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
       "first_seen": "2026-12-04"
     }
   }
