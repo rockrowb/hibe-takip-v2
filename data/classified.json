@@ -5,7 +5,7 @@
       "ok": true,
       "checked": "2026-12-05",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605371 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -40,8 +40,8 @@
     "ticaret_bakanligi": {
       "ok": true,
       "checked": "2026-12-05",
-      "found": 4,
-      "diag": "/destekler -> HTTP 200, 56294 byte HTML, 161 link, 5 olası duyuru"
+      "found": 11,
+      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> HTTP 200, 76797 byte HTML, 217 link, 21 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -83,7 +83,7 @@
       "ok": true,
       "checked": "2026-12-05",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 54723 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54724 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -160,8 +160,8 @@
     "geka": {
       "ok": true,
       "checked": "2026-12-05",
-      "found": 131,
-      "diag": "/ -> HTTP 200, 214889 byte HTML, 359 link, 214 olası duyuru"
+      "found": 130,
+      "diag": "/ -> HTTP 200, 214152 byte HTML, 358 link, 213 olası duyuru"
     },
     "ika": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-05",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262000 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262043 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-05",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913010 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913026 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -226,8 +226,8 @@
     "bakka": {
       "ok": true,
       "checked": "2026-12-05",
-      "found": 1,
-      "diag": "/duyurular -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 1361 byte HTML, 1 link, 1 olası duyuru"
+      "found": 34,
+      "diag": "/duyurular -> HTTP 200, 293815 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": true,
