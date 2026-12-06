@@ -40,8 +40,8 @@
     "ticaret_bakanligi": {
       "ok": true,
       "checked": "2026-12-06",
-      "found": 11,
-      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> HTTP 200, 76797 byte HTML, 217 link, 21 olası duyuru"
+      "found": 4,
+      "diag": "/destekler -> HTTP 200, 56201 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -83,7 +83,7 @@
       "ok": true,
       "checked": "2026-12-06",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 54724 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54718 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -95,7 +95,7 @@
       "ok": true,
       "checked": "2026-12-06",
       "found": 28,
-      "diag": "/destekler -> HTTP 200, 147464 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 288355 byte HTML, 287 link, 66 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 147464 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 278164 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-06",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913026 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913080 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -239,7 +239,7 @@
       "ok": true,
       "checked": "2026-12-06",
       "found": 67,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 376178 byte HTML, 269 link, 195 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 376226 byte HTML, 269 link, 195 olası duyuru"
     },
     "gsb": {
       "ok": true,
@@ -34613,6 +34613,15 @@
       ],
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
+      "first_seen": "2026-12-06"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7425/Bakan-Yumakli-Sakarya-Ve-Kocaeliye-Yeni-Yatirimla-Ilave-Icme-Suyu-Saglanacak": {
+      "title": "BAKAN YUMAKLI: “SAKARYA VE KOCAELİ'YE YENİ YATIRIMLA İLAVE İÇME SUYU SAĞLANACAK”",
+      "url": "https://www.tarimorman.gov.tr/Haber/7425/Bakan-Yumakli-Sakarya-Ve-Kocaeliye-Yeni-Yatirimla-Ilave-Icme-Suyu-Saglanacak",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
       "first_seen": "2026-12-06"
     }
   }
