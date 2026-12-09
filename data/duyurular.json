@@ -5,7 +5,7 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605371 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40749 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40958 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -35,13 +35,13 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 18,
-      "diag": "/tr/duyuru -> HTTP 200, 94382 byte HTML, 212 link, 18 olası duyuru"
+      "diag": "/tr/duyuru -> HTTP 200, 94534 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
       "checked": "2026-12-09",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56294 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56201 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -95,13 +95,13 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 28,
-      "diag": "/destekler -> HTTP 200, 147245 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 278027 byte HTML, 287 link, 66 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 147660 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 279363 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-09",
-      "found": 19,
-      "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
+      "found": 0,
+      "diag": "/destekler/ -> HTTP 503 | /destekler -> HTTP 503"
     },
     "cka": {
       "ok": true,
@@ -131,7 +131,7 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 45,
-      "diag": "/ -> HTTP 200, 123702 byte HTML, 280 link, 64 olası duyuru"
+      "diag": "/ -> HTTP 200, 123727 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
@@ -173,13 +173,13 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 53,
-      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31325 byte HTML, 132 link, 83 olası duyuru"
+      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31413 byte HTML, 132 link, 83 olası duyuru"
     },
     "zafer": {
       "ok": true,
       "checked": "2026-12-09",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262043 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262000 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913203 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913150 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -227,7 +227,7 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 34,
-      "diag": "/duyurular -> HTTP 200, 294054 byte HTML, 108 link, 68 olası duyuru"
+      "diag": "/duyurular -> HTTP 200, 294286 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": true,
@@ -239,13 +239,13 @@
       "ok": true,
       "checked": "2026-12-09",
       "found": 67,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 385866 byte HTML, 272 link, 200 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 386979 byte HTML, 274 link, 200 olası duyuru"
     },
     "gsb": {
       "ok": true,
       "checked": "2026-12-09",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54407 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54494 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "tema_listesi": [
@@ -283,8 +283,8 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-09T01:09:35Z",
-    "pending_count": 2762
+    "checked_at": "2026-12-09T20:14:02Z",
+    "pending_count": 2772
   },
   "items": {
     "https://ka.gov.tr/kalkinma-ajanslari": {
@@ -40722,6 +40722,110 @@
       "first_seen": "2026-12-08",
       "olasi_tur": "hibe_olabilir",
       "duplicate_of": "https://bakka.gov.tr/duyuru/milli-teknoloji-uzmanlik-programlari-basliyor"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-kume-5-enerji-alani-2027-yili-ilk-cagrilari-basvuruya-acildi-son-basvuru-31": {
+      "title": "Ufuk Avrupa Küme 5 Enerji Alanı 2027 Yılı İlk Çağrıları Başvuruya Açıldı! Son Başvuru: 31 Mart 2027",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-kume-5-enerji-alani-2027-yili-ilk-cagrilari-basvuruya-acildi-son-basvuru-31",
+      "date": "2027-03-31",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/msca-staff-exchanges-2027-cagrisi-icin-cevrimici-uluslararasi-proje-pazari-etkinligi": {
+      "title": "MSCA Staff Exchanges 2027 Çağrısı için Çevrimiçi Uluslararası Proje Pazarı Etkinliği",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/msca-staff-exchanges-2027-cagrisi-icin-cevrimici-uluslararasi-proje-pazari-etkinligi",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/kisisellestirilmis-tip-ortakligi-ep-permed-kisisellestirilmis-tip-alanindaki-0": {
+      "title": "Kişiselleştirilmiş Tıp Ortaklığı (EP PerMed)-Kişiselleştirilmiş Tıp Alanındaki Araştırmaların Ticarileştirilmesi Desteklenecek: Venture Creator Programı 2027 Başvuruya Açıldı!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/kisisellestirilmis-tip-ortakligi-ep-permed-kisisellestirilmis-tip-alanindaki-0",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://tubitak.gov.tr/tr/duyuru/1001-udap-ulusal-deprem-arastirmalari-programi-ortak-cagrisi-2026-yili-sonuclari-aciklandi": {
+      "title": "1001 - UDAP Ulusal Deprem Araştırmaları Programı Ortak Çağrısı 2026 Yılı Sonuçları Açıklandı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/1001-udap-ulusal-deprem-arastirmalari-programi-ortak-cagrisi-2026-yili-sonuclari-aciklandi",
+      "date": null,
+      "on_tarihler": [],
+      "source": "TÜBİTAK",
+      "source_id": "tubitak",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "sonuc_olabilir"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305770-bakan-bak-istanbulda-acilis-ve-temel-atma-torenlerine-katildi": {
+      "title": "BAKAN BAK İSTANBUL'DA AÇILIŞ VE TEMEL ATMA TÖRENLERİNE KATILDI28.11.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305770-bakan-bak-istanbulda-acilis-ve-temel-atma-torenlerine-katildi",
+      "date": "2026-11-28",
+      "on_tarihler": [
+        "2026-11-28"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305733-turkiyenin-istanbulda-olimpiyat-oyunlarina-ev-sahipligi-yapma-vizyonu-ve-proje-planlari-iocye-sunuldu": {
+      "title": "TÜRKİYE’NİN İSTANBUL’DA OLİMPİYAT OYUNLARI’NA EV SAHİPLİĞİ YAPMA VİZYONU VE PROJE PLANLARI IOC’YE SUNULDU26.11.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305733-turkiyenin-istanbulda-olimpiyat-oyunlarina-ev-sahipligi-yapma-vizyonu-ve-proje-planlari-iocye-sunuldu",
+      "date": "2026-11-26",
+      "on_tarihler": [
+        "2026-11-26"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
+    },
+    "https://oka.gov.tr/haber/tokat-turizminde-hizmet-kalitesi-ve-yerel-kapasite-gucleniyor": {
+      "title": "04ARALIK2026Tokat Turizminde Hizmet Kalitesi ve Yerel Kapasite Güçleniyor",
+      "url": "https://oka.gov.tr/haber/tokat-turizminde-hizmet-kalitesi-ve-yerel-kapasite-gucleniyor",
+      "date": "2026-12-04",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
+    },
+    "https://oka.gov.tr/haber/anadoludakiler-kampuste-oka-ve-omu-den-yoresel-degerleri-gelecege-tasiyacak-is-birligi": {
+      "title": "07ARALIK2026Anadoludakiler Kampüste: OKA ve OMÜ’den Yöresel Değerleri Geleceğe Taşıyacak İş Birliği",
+      "url": "https://oka.gov.tr/haber/anadoludakiler-kampuste-oka-ve-omu-den-yoresel-degerleri-gelecege-tasiyacak-is-birligi",
+      "date": "2026-12-07",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.kuzka.gov.tr/news/tc-ankara-kalkinma-ajansi-personel-alim-ilani-474": {
+      "title": "09AralıkT.C. Ankara Kalkınma Ajansı Personel Alım İlanı",
+      "url": "https://www.kuzka.gov.tr/news/tc-ankara-kalkinma-ajansi-personel-alim-ilani-474",
+      "date": null,
+      "on_tarihler": [],
+      "source": "KUZKA (Kuzey Anadolu Kalkınma Ajansı)",
+      "source_id": "kuzka",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
+    },
+    "https://bakka.gov.tr/duyuru/ankara-kalkinma-ajansi-personel-alim-ilani": {
+      "title": "Ankara Kalkınma Ajansı Personel Alım İlanı",
+      "url": "https://bakka.gov.tr/duyuru/ankara-kalkinma-ajansi-personel-alim-ilani",
+      "date": null,
+      "on_tarihler": [],
+      "source": "BAKKA (Batı Karadeniz Kalkınma Ajansı)",
+      "source_id": "bakka",
+      "first_seen": "2026-12-09",
+      "olasi_tur": "belirsiz"
     }
   }
 }
