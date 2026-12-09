@@ -1,249 +1,249 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source_status": {
     "ka_gov": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 3,
       "diag": "/destekler -> HTTP 200, 605345 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 26,
       "diag": "/tr/duyurular/ -> HTTP 200, 145891 byte HTML, 101 link, 38 olası duyuru"
     },
     "horizon_avrupa": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 50,
       "diag": "/tr/haberler -> HTTP 200, 40749 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 0,
       "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru"
     },
     "kosgeb": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 1,
       "diag": "/site/tr/genel/destekler -> HTTP 200, 73115 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 65953 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 18,
       "diag": "/tr/duyuru -> HTTP 200, 94382 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56201 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56294 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 52,
       "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 82,
       "diag": "/ -> HTTP 200, 883224 byte HTML, 119 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 25,
       "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153333 byte HTML, 92 link, 28 olası duyuru"
     },
     "stgm": {
       "ok": false,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 0,
       "diag": "/hibe-duyurulari -> HTTP 403"
     },
     "cssp": {
       "ok": false,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 0,
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
     },
     "istka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 24,
       "diag": "/destekler -> HTTP 404 | /tr/basvuru-cagrilari -> HTTP 404 | /duyurular -> HTTP 200, 133937 byte HTML, 127 link, 60 olası duyuru"
     },
     "ankaraka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 54724 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54719 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 16,
       "diag": "/destekler -> HTTP 200, 74714 byte HTML, 55 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 147245 byte HTML, 147 link, 65 olası duyuru | /duyurular -> HTTP 200, 278027 byte HTML, 287 link, 66 olası duyuru"
     },
     "karacadag": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 19,
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 20,
       "diag": "/tr/guncel-destekler -> HTTP 200, 36454 byte HTML, 105 link, 45 olası duyuru"
     },
     "baka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 1,
       "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35563 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 76,
       "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
       "ok": false,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 0,
       "diag": "/destekler/guncel-destek-programlari -> HTTP 404"
     },
     "oka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 45,
       "diag": "/ -> HTTP 200, 123702 byte HTML, 280 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 21,
       "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246518 byte HTML, 135 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 77,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108075 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 3,
-      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 483402 byte HTML, 644 link, 182 olası duyuru"
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 484672 byte HTML, 644 link, 182 olası duyuru"
     },
     "gmka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 40,
       "diag": "/acik-destek-programlari -> HTTP 200, 71676 byte HTML, 95 link, 52 olası duyuru"
     },
     "geka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 130,
       "diag": "/ -> HTTP 200, 214152 byte HTML, 358 link, 213 olası duyuru"
     },
     "ika": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 2,
       "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37147 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 53,
       "diag": "/tr/33286/DESTEKLER -> HTTP 200, 31325 byte HTML, 132 link, 83 olası duyuru"
     },
     "zafer": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262000 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262043 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 51,
       "diag": "/destekler -> HTTP 200, 29060 byte HTML, 147 link, 85 olası duyuru"
     },
     "kuzka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913179 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913203 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 126,
       "diag": "/home -> HTTP 200, 101667 byte HTML, 196 link, 135 olası duyuru"
     },
     "serka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 145,
       "diag": "/destekler -> HTTP 200, 61685 byte HTML, 256 link, 198 olası duyuru"
     },
     "daka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 65,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 66598 byte HTML, 167 link, 73 olası duyuru"
     },
     "dika": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 27,
       "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 34,
       "diag": "/duyurular -> HTTP 200, 294054 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 349,
       "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213074 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 67,
       "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16161 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 385866 byte HTML, 272 link, 200 olası duyuru"
     },
     "gsb": {
       "ok": true,
-      "checked": "2026-12-08",
+      "checked": "2026-12-09",
       "found": 22,
       "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54407 byte HTML, 106 link, 59 olası duyuru"
     }
@@ -283,7 +283,7 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-08T17:51:59Z",
+    "checked_at": "2026-12-09T01:09:35Z",
     "pending_count": 2762
   },
   "items": {
