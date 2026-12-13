@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40897 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40846 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -29,7 +29,7 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 1,
-      "diag": "/site/tr/genel/destekler -> HTTP 200, 74298 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 65953 byte HTML, 131 link, 1 olası duyuru"
+      "diag": "/site/tr/genel/destekler -> HTTP 200, 75080 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 65953 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
@@ -53,7 +53,7 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 82,
-      "diag": "/ -> HTTP 200, 883224 byte HTML, 119 link, 82 olası duyuru"
+      "diag": "/ -> HTTP 200, 740235 byte HTML, 118 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
@@ -83,13 +83,13 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 54719 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 54723 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-13",
-      "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 16,
+      "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": true,
@@ -160,8 +160,8 @@
     "geka": {
       "ok": true,
       "checked": "2026-12-13",
-      "found": 130,
-      "diag": "/ -> HTTP 200, 214152 byte HTML, 358 link, 213 olası duyuru"
+      "found": 129,
+      "diag": "/ -> HTTP 200, 213445 byte HTML, 357 link, 212 olası duyuru"
     },
     "ika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913184 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913198 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -245,7 +245,7 @@
       "ok": true,
       "checked": "2026-12-13",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54766 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54912 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "items": {
@@ -35127,6 +35127,26 @@
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
       "first_seen": "2026-12-12"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/o-cei-projesi-ikinci-acik-cagrisi-basvurulara-acildi-son-basvuru-14-ocak-2027": {
+      "title": "O-CEI Projesi İkinci Açık Çağrısı Başvurulara Açıldı!- Son Başvuru: 14 Ocak 2027",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/o-cei-projesi-ikinci-acik-cagrisi-basvurulara-acildi-son-basvuru-14-ocak-2027",
+      "date": "2027-01-14",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-13"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/305963-bakan-baktan-halkbank-genciz-zirvesinde-genclere-mucadele-tavsiyesi": {
+      "title": "BAKAN BAK’TAN HALKBANK GENÇİZ ZİRVESİ’NDE GENÇLERE MÜCADELE TAVSİYESİ04.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/305963-bakan-baktan-halkbank-genciz-zirvesinde-genclere-mucadele-tavsiyesi",
+      "date": "2026-12-04",
+      "on_tarihler": [
+        "2026-12-04"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-13"
     }
   }
 }
