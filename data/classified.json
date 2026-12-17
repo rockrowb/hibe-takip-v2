@@ -2,10 +2,10 @@
   "last_updated": "2026-12-17",
   "source_status": {
     "ka_gov": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 3,
+      "diag": "/destekler -> HTTP 200, 605340 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -17,19 +17,19 @@
       "ok": true,
       "checked": "2026-12-17",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40575 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40736 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/gelismis-arama -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru"
     },
     "kosgeb": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/site/tr/genel/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /site/tr/genel/duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 1,
+      "diag": "/site/tr/genel/destekler -> HTTP 200, 73919 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
@@ -44,10 +44,10 @@
       "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haber/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 52,
+      "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
@@ -59,7 +59,7 @@
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 11885 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "stgm": {
       "ok": false,
@@ -71,163 +71,163 @@
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/ihaleler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1018)')))"
     },
     "istka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvuru-cagrilari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11909 byte HTML, 0 link, 0 olası duyuru | /tr/basvuru-cagrilari -> HTTP 200, 11922 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11908 byte HTML, 0 link, 0 olası duyuru"
     },
     "ankaraka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/ajans-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 11948 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11948 byte HTML, 0 link, 0 olası duyuru"
     },
     "izka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-17",
-      "found": 16,
-      "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "bebka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11951 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11951 byte HTML, 0 link, 0 olası duyuru"
     },
     "karacadag": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/destekler/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 19,
+      "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/tr/guncel-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/guncel-destek -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/tr/guncel-destekler -> HTTP 200, 11885 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> HTTP 200, 11882 byte HTML, 0 link, 0 olası duyuru"
     },
     "baka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11969 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11871 byte HTML, 0 link, 0 olası duyuru"
     },
     "dogaka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /medya/guncel-duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /medya/guncel-duyurular -> HTTP 200, 11905 byte HTML, 0 link, 0 olası duyuru"
     },
     "mevka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 11924 byte HTML, 0 link, 0 olası duyuru"
     },
     "oka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/ -> HTTP 200, 11942 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11954 byte HTML, 0 link, 0 olası duyuru"
     },
     "doka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/acik-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/acik-destekler -> HTTP 200, 11834 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11891 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 11911 byte HTML, 0 link, 0 olası duyuru"
     },
     "oran": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> HTTP 200, 12003 byte HTML, 0 link, 0 olası duyuru"
     },
     "marka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11918 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11949 byte HTML, 0 link, 0 olası duyuru"
     },
     "gmka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/acik-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/acik-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> HTTP 200, 11871 byte HTML, 0 link, 0 olası duyuru"
     },
     "geka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvurusu-devam-eden-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/ -> HTTP 200, 11923 byte HTML, 0 link, 0 olası duyuru | /tr/basvurusu-devam-eden-destekler -> HTTP 200, 11924 byte HTML, 0 link, 0 olası duyuru"
     },
     "ika": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11862 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11881 byte HTML, 0 link, 0 olası duyuru"
     },
     "trakyaka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/tr/33286/DESTEKLER -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/tr/33286/DESTEKLER -> HTTP 200, 12046 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11937 byte HTML, 0 link, 0 olası duyuru"
     },
     "zafer": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 80,
+      "diag": "/destekler -> HTTP 200, 260801 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11950 byte HTML, 0 link, 0 olası duyuru | /haberler -> HTTP 200, 11949 byte HTML, 0 link, 0 olası duyuru"
     },
     "kuzka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/ -> HTTP 200, 11801 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 11914 byte HTML, 0 link, 0 olası duyuru"
     },
     "kudaka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/home -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/home -> HTTP 200, 11951 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11977 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 11918 byte HTML, 0 link, 0 olası duyuru"
     },
     "serka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11914 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11869 byte HTML, 0 link, 0 olası duyuru"
     },
     "daka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11934 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11954 byte HTML, 0 link, 0 olası duyuru"
     },
     "fka": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 12029 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11999 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 11977 byte HTML, 0 link, 0 olası duyuru"
     },
     "dika": {
       "ok": false,
       "checked": "2026-12-17",
       "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/destekler -> HTTP 200, 11913 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11978 byte HTML, 0 link, 0 olası duyuru"
     },
     "bakka": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 34,
+      "diag": "/duyurular -> HTTP 200, 294286 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": false,
@@ -242,10 +242,10 @@
       "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyuru -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "gsb": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-17",
-      "found": 0,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 22,
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54565 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "items": {
@@ -40177,6 +40177,17 @@
       "source_id": "unesco_turkiye",
       "first_seen": "2026-12-17",
       "olasi_tur": "belirsiz"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/avrupa-yenilik-konseyi-eic-kilavuz-pathfinder-2027-cagrilarina-hazirlik-egitimi-15-0": {
+      "title": "Avrupa Yenilik Konseyi (EIC) Kılavuz (Pathfinder) 2027 Çağrılarına Hazırlık Eğitimi, 15 Aralık 2026, İstanbul",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/avrupa-yenilik-konseyi-eic-kilavuz-pathfinder-2027-cagrilarina-hazirlik-egitimi-15-0",
+      "date": "2026-12-15",
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-17",
+      "olasi_tur": "hibe_olabilir",
+      "duplicate_of": "https://ufukavrupa.org.tr/tr/haberler/avrupa-yenilik-konseyi-eic-kilavuz-pathfinder-2027-cagrilarina-hazirlik-egitimi-15-aralik"
     }
   }
 }
