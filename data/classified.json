@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 41035 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40973 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -29,7 +29,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 1,
-      "diag": "/site/tr/genel/destekler -> HTTP 200, 73919 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
+      "diag": "/site/tr/genel/destekler -> HTTP 200, 75268 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
@@ -83,7 +83,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 55169 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 55668 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -113,7 +113,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 1,
-      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35515 byte HTML, 94 link, 44 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 28249 byte HTML, 86 link, 37 olası duyuru | /duyurular -> HTTP 200, 35518 byte HTML, 94 link, 44 olası duyuru"
     },
     "dogaka": {
       "ok": true,
@@ -131,7 +131,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 45,
-      "diag": "/ -> HTTP 200, 124679 byte HTML, 282 link, 64 olası duyuru"
+      "diag": "/ -> HTTP 200, 124675 byte HTML, 282 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
@@ -143,7 +143,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 77,
-      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108075 byte HTML, 184 link, 120 olası duyuru"
+      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108164 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 260715 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913177 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913151 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -233,7 +233,7 @@
       "ok": true,
       "checked": "2026-12-18",
       "found": 348,
-      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 212631 byte HTML, 577 link, 383 olası duyuru"
+      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 212724 byte HTML, 577 link, 383 olası duyuru"
     },
     "tarim_orman": {
       "ok": false,
@@ -40289,6 +40289,80 @@
       "source_id": "bakka",
       "first_seen": "2026-12-18",
       "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/brainhealth-avrupa-ortakligi-cagrilari-ocak-2027de-basvuruya-acilacak": {
+      "title": "BrainHealth Avrupa Ortaklığı çağrıları Ocak 2027'de başvuruya açılacak!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/brainhealth-avrupa-ortakligi-cagrilari-ocak-2027de-basvuruya-acilacak",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-4": {
+      "title": "Ufuk Avrupa Sağlık Kümesi ve Kanser Misyonu Ortak Arama Duyurusu",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-4",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "belirsiz",
+      "duplicate_of": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-2"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/avrupa-hayvan-sagligi-ve-refahi-ortakligi-2027-cagrisi-ulusal-bilgi-gunu": {
+      "title": "Avrupa Hayvan Sağlığı ve Refahı Ortaklığı 2027 Çağrısı Ulusal Bilgi Günü",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/avrupa-hayvan-sagligi-ve-refahi-ortakligi-2027-cagrisi-ulusal-bilgi-gunu",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/kentsel-gecisleri-surdurulebilir-bir-gelecege-yonlendirme-dut-ortakligi-2027-2028": {
+      "title": "Kentsel Geçişleri Sürdürülebilir Bir Geleceğe Yönlendirme (DUT) Ortaklığı 2027-2028 Çağrıları İçin Paydaş Görüşü Toplamaktadır",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/kentsel-gecisleri-surdurulebilir-bir-gelecege-yonlendirme-dut-ortakligi-2027-2028",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.ktb.gov.tr/TR-481212/yenimahalle-ilce-halk-kutuphanesi-2026-2028-yillarina-sari-yapim-isi.html": {
+      "title": "Yenimahalle İlçe Halk Kütüphanesi 2026-2028 Yıllarına Sari Yapım İşi",
+      "url": "https://www.ktb.gov.tr/TR-481212/yenimahalle-ilce-halk-kutuphanesi-2026-2028-yillarina-sari-yapim-isi.html",
+      "date": "2026-12-18",
+      "on_tarihler": [],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "belirsiz",
+      "duplicate_of": "https://www.ktb.gov.tr/TR-480482/yenimahalle-ilce-halk-kutuphanesi-2026-2028-yillarina-sari-yapim-isi.html"
+    },
+    "https://oka.gov.tr/haber/samsun-da-genclerin-sosyal-girisimcilik-kapasitesi-guclendiriliyor": {
+      "title": "18ARALIK2026Samsun’da Gençlerin Sosyal Girişimcilik Kapasitesi Güçlendiriliyor",
+      "url": "https://oka.gov.tr/haber/samsun-da-genclerin-sosyal-girisimcilik-kapasitesi-guclendiriliyor",
+      "date": "2026-12-18",
+      "on_tarihler": [],
+      "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
+      "source_id": "oka",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.oran.org.tr/duyuru/ipekyolu-kalkinma-ajansi-personel-alimi-ilani": {
+      "title": "Aralık 18, 2026İpekyolu Kalkınma Ajansı Personel Alımı İlanıİpekyolu Kalkınma Ajansı,29.09.2019 tarihli ve 30788 sayılı Resmî Gazete'de yayımlanan Kalkınma Ajansları Personel\r\nYönetmeliği hükümleri çerçevesinde",
+      "url": "https://www.oran.org.tr/duyuru/ipekyolu-kalkinma-ajansi-personel-alimi-ilani",
+      "date": "2019-09-29",
+      "on_tarihler": [
+        "2019-09-29"
+      ],
+      "source": "ORAN (Orta Anadolu Kalkınma Ajansı)",
+      "source_id": "oran",
+      "first_seen": "2026-12-18",
+      "olasi_tur": "haber_olabilir"
     }
   }
 }
