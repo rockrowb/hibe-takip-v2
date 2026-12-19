@@ -29,7 +29,7 @@
       "ok": true,
       "checked": "2026-12-19",
       "found": 1,
-      "diag": "/site/tr/genel/destekler -> HTTP 200, 75268 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
+      "diag": "/site/tr/genel/destekler -> HTTP 200, 74486 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
@@ -41,7 +41,7 @@
       "ok": true,
       "checked": "2026-12-19",
       "found": 12,
-      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> HTTP 200, 77545 byte HTML, 217 link, 21 olası duyuru"
+      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> HTTP 200, 77452 byte HTML, 217 link, 21 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-19",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-19",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913151 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913153 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -245,7 +245,7 @@
       "ok": true,
       "checked": "2026-12-19",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54565 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 55047 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "tema_listesi": [
@@ -283,8 +283,8 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-19T11:42:08Z",
-    "pending_count": 2838
+    "checked_at": "2026-12-19T19:03:41Z",
+    "pending_count": 2841
   },
   "items": {
     "https://ka.gov.tr/kalkinma-ajanslari": {
@@ -41585,6 +41585,42 @@
       "on_tarihler": [],
       "source": "Ticaret Bakanlığı",
       "source_id": "ticaret_bakanligi",
+      "first_seen": "2026-12-19",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306147-bakan-bak-herkesi-spora-davet-ediyoruz": {
+      "title": "BAKAN BAK: “HERKESİ SPORA DAVET EDİYORUZ”12.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306147-bakan-bak-herkesi-spora-davet-ediyoruz",
+      "date": "2026-12-12",
+      "on_tarihler": [
+        "2026-12-12"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-19",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306145-bakan-bak-4-6-yas-temel-hareket-becerileri-egitim-programinin-tanitimina-katildi": {
+      "title": "BAKAN BAK, 4-6 YAŞ TEMEL HAREKET BECERİLERİ EĞİTİM PROGRAMI'NIN TANITIMINA KATILDI11.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306145-bakan-bak-4-6-yas-temel-hareket-becerileri-egitim-programinin-tanitimina-katildi",
+      "date": "2026-12-11",
+      "on_tarihler": [
+        "2026-12-11"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
+      "first_seen": "2026-12-19",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306091-bakan-baktan-fenerbahce-tarfin-icin-tebrik-mesaji": {
+      "title": "BAKAN BAK’TAN FENERBAHÇE TARFİN İÇİN TEBRİK MESAJI09.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306091-bakan-baktan-fenerbahce-tarfin-icin-tebrik-mesaji",
+      "date": "2026-12-09",
+      "on_tarihler": [
+        "2026-12-09"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
       "first_seen": "2026-12-19",
       "olasi_tur": "belirsiz"
     }
