@@ -41,7 +41,7 @@
       "ok": true,
       "checked": "2026-12-20",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56274 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -83,7 +83,7 @@
       "ok": true,
       "checked": "2026-12-20",
       "found": 72,
-      "diag": "/ajans-destek-programlari -> HTTP 200, 55668 byte HTML, 124 link, 87 olası duyuru"
+      "diag": "/ajans-destek-programlari -> HTTP 200, 55672 byte HTML, 124 link, 87 olası duyuru"
     },
     "izka": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-20",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-20",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913149 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913159 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -283,7 +283,7 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-20T11:49:55Z",
+    "checked_at": "2026-12-20T19:03:40Z",
     "pending_count": 2841
   },
   "items": {
