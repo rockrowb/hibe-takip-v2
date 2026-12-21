@@ -71,7 +71,7 @@
       "ok": false,
       "checked": "2026-12-21",
       "found": 0,
-      "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by NameResolutionError(\"HTTPSConnection(host='www.cfcu.gov.tr', port=443): Failed to resolve 'www.cfcu.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by NameResolutionError(\"HTTPSConnection(host='www.cfcu.gov.tr', port=443): Failed to resolve 'www.cfcu.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.cfcu.gov.tr', port=443): Failed to resolve 'www.cfcu.gov.tr' ([Errno -3] Temporary failure in name resolution)\"))"
+      "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
     },
     "istka": {
       "ok": true,
@@ -137,7 +137,7 @@
       "ok": true,
       "checked": "2026-12-21",
       "found": 21,
-      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246496 byte HTML, 135 link, 53 olası duyuru"
+      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246533 byte HTML, 135 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-21",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913163 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913149 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": true,
@@ -283,7 +283,7 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-21T14:34:45Z",
+    "checked_at": "2026-12-21T22:24:45Z",
     "pending_count": 2851
   },
   "items": {
