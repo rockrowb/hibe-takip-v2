@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-22",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-22",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913163 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913177 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
