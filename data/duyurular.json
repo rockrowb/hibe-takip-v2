@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-24",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40524 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 40326 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -38,10 +38,10 @@
       "diag": "/tr/duyuru -> HTTP 200, 94216 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
-      "ok": false,
+      "ok": true,
       "checked": "2026-12-24",
-      "found": 0,
-      "diag": "/destekler -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /destekler (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\")) | /duyurular -> hata: HTTPSConnectionPool(host='ticaret.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by NameResolutionError(\"HTTPSConnection(host='ticaret.gov.tr', port=443): Failed to resolve 'ticaret.gov.tr' ([Errno -3] Temporary failure in name resolution)\"))"
+      "found": 4,
+      "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -137,7 +137,7 @@
       "ok": true,
       "checked": "2026-12-24",
       "found": 21,
-      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 246559 byte HTML, 135 link, 53 olası duyuru"
+      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 236773 byte HTML, 134 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-24",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262007 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-24",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913167 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913137 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
@@ -227,7 +227,7 @@
       "ok": true,
       "checked": "2026-12-24",
       "found": 34,
-      "diag": "/duyurular -> HTTP 200, 294488 byte HTML, 108 link, 68 olası duyuru"
+      "diag": "/duyurular -> HTTP 200, 294762 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": true,
@@ -283,8 +283,8 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-24T13:39:44Z",
-    "pending_count": 2861
+    "checked_at": "2026-12-24T20:39:11Z",
+    "pending_count": 2862
   },
   "items": {
     "https://ka.gov.tr/kalkinma-ajanslari": {
@@ -41827,6 +41827,27 @@
       "on_tarihler": [],
       "source": "TÜBİTAK",
       "source_id": "tubitak",
+      "first_seen": "2026-12-24",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ortak-arama-duyurusu-22": {
+      "title": "Ufuk Avrupa Sağlık Kümesi Ortak Arama Duyurusu",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ortak-arama-duyurusu-22",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-24",
+      "olasi_tur": "belirsiz",
+      "duplicate_of": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ortak-arama-duyurusu-12"
+    },
+    "https://bakka.gov.tr/duyuru/siber-vatan-programi-danismanlik-hizmet-alimi-ihale-sonucu-ilani": {
+      "title": "Siber Vatan Programı Danışmanlık Hizmet Alımı İhale Sonucu İlanı",
+      "url": "https://bakka.gov.tr/duyuru/siber-vatan-programi-danismanlik-hizmet-alimi-ihale-sonucu-ilani",
+      "date": null,
+      "on_tarihler": [],
+      "source": "BAKKA (Batı Karadeniz Kalkınma Ajansı)",
+      "source_id": "bakka",
       "first_seen": "2026-12-24",
       "olasi_tur": "hibe_olabilir"
     }
