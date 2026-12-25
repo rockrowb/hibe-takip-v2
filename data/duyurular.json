@@ -1,249 +1,249 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "source_status": {
     "ka_gov": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 3,
       "diag": "/destekler -> HTTP 200, 605340 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 26,
       "diag": "/tr/duyurular/ -> HTTP 200, 146717 byte HTML, 103 link, 38 olası duyuru"
     },
     "horizon_avrupa": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 40326 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 45009 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru"
     },
     "kosgeb": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 1,
       "diag": "/site/tr/genel/destekler -> HTTP 200, 73303 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66141 byte HTML, 131 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 18,
       "diag": "/tr/duyuru -> HTTP 200, 94216 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56274 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 52,
       "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
     },
     "unesco_turkiye": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 82,
       "diag": "/ -> HTTP 200, 770652 byte HTML, 123 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 25,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 153301 byte HTML, 92 link, 28 olası duyuru"
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 154318 byte HTML, 92 link, 28 olası duyuru"
     },
     "stgm": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/hibe-duyurulari -> HTTP 403"
     },
     "cssp": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
     },
     "istka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvuru-cagrilari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "ankaraka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/ajans-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "izka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 16,
       "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "karacadag": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 19,
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 20,
       "diag": "/tr/guncel-destekler -> HTTP 200, 37147 byte HTML, 106 link, 45 olası duyuru"
     },
     "baka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "dogaka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 76,
       "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
     },
     "mevka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler/guncel-destek-programlari -> HTTP 404"
     },
     "oka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 45,
       "diag": "/ -> HTTP 200, 124470 byte HTML, 282 link, 64 olası duyuru"
     },
     "doka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 21,
       "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 236773 byte HTML, 134 link, 53 olası duyuru"
     },
     "oran": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 77,
       "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108164 byte HTML, 184 link, 120 olası duyuru"
     },
     "marka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "gmka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/acik-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "geka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvurusu-devam-eden-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "ika": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 2,
       "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37149 byte HTML, 120 link, 61 olası duyuru"
     },
     "trakyaka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/tr/33286/DESTEKLER -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "zafer": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 261964 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262639 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "kuzka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913137 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913139 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/home -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "serka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "daka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 28,
       "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
     },
     "fka": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "dika": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 27,
       "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
     },
     "bakka": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 34,
       "diag": "/duyurular -> HTTP 200, 294762 byte HTML, 108 link, 68 olası duyuru"
     },
     "ktb": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 349,
       "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213230 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": false,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 0,
       "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyuru -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "gsb": {
       "ok": true,
-      "checked": "2026-12-24",
+      "checked": "2026-12-25",
       "found": 22,
       "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 55047 byte HTML, 106 link, 59 olası duyuru"
     }
@@ -283,8 +283,8 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-24T20:39:11Z",
-    "pending_count": 2862
+    "checked_at": "2026-12-25T13:27:54Z",
+    "pending_count": 2865
   },
   "items": {
     "https://ka.gov.tr/kalkinma-ajanslari": {
@@ -41849,6 +41849,47 @@
       "source": "BAKKA (Batı Karadeniz Kalkınma Ajansı)",
       "source_id": "bakka",
       "first_seen": "2026-12-24",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-5": {
+      "title": "Ufuk Avrupa Sağlık Kümesi ve Kanser Misyonu Ortak Arama Duyurusu",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-5",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-25",
+      "olasi_tur": "belirsiz",
+      "duplicate_of": "https://ufukavrupa.org.tr/tr/haberler/ufuk-avrupa-saglik-kumesi-ve-kanser-misyonu-ortak-arama-duyurusu-2"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/be-ready-now-ortakligi-jtc2027-duyurusu": {
+      "title": "BE READY NOW Ortaklığı - JTC2027 Ön Duyurusu",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/be-ready-now-ortakligi-jtc2027-duyurusu",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-25",
+      "olasi_tur": "belirsiz"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/wings-projesi-teknoloji-transfer-ofisleri-icin-kapasite-gelistirme-programi-basvuruya": {
+      "title": "WINGS Projesi: Teknoloji Transfer Ofisleri için Kapasite Geliştirme Programı – Başvuruya Açıldı!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/wings-projesi-teknoloji-transfer-ofisleri-icin-kapasite-gelistirme-programi-basvuruya",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-25",
+      "olasi_tur": "hibe_olabilir"
+    },
+    "https://www.sivildusun.net/iki-small-grants-iklim-projelerine-hibe-veriyor/": {
+      "title": "IKI Small Grants iklim projelerine hibe veriyor",
+      "url": "https://www.sivildusun.net/iki-small-grants-iklim-projelerine-hibe-veriyor/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Düşün AB Programı",
+      "source_id": "sivil_dusun",
+      "first_seen": "2026-12-25",
       "olasi_tur": "hibe_olabilir"
     }
   }
