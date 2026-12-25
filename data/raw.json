@@ -17,7 +17,7 @@
       "ok": true,
       "checked": "2026-12-25",
       "found": 50,
-      "diag": "/tr/haberler -> HTTP 200, 45009 byte HTML, 122 link, 55 olası duyuru"
+      "diag": "/tr/haberler -> HTTP 200, 45164 byte HTML, 122 link, 55 olası duyuru"
     },
     "yatirimadestek": {
       "ok": false,
@@ -41,7 +41,7 @@
       "ok": true,
       "checked": "2026-12-25",
       "found": 4,
-      "diag": "/destekler -> HTTP 200, 56274 byte HTML, 161 link, 5 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 56181 byte HTML, 161 link, 5 olası duyuru"
     },
     "ua_erasmus": {
       "ok": true,
@@ -53,13 +53,13 @@
       "ok": true,
       "checked": "2026-12-25",
       "found": 82,
-      "diag": "/ -> HTTP 200, 770652 byte HTML, 123 link, 82 olası duyuru"
+      "diag": "/ -> HTTP 200, 769977 byte HTML, 120 link, 82 olası duyuru"
     },
     "sivil_dusun": {
       "ok": true,
       "checked": "2026-12-25",
       "found": 25,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 154318 byte HTML, 92 link, 28 olası duyuru"
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 154201 byte HTML, 92 link, 28 olası duyuru"
     },
     "stgm": {
       "ok": false,
@@ -118,8 +118,8 @@
     "dogaka": {
       "ok": true,
       "checked": "2026-12-25",
-      "found": 76,
-      "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
+      "found": 47,
+      "diag": "/destekler/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /medya/guncel-duyurular -> HTTP 200, 45226 byte HTML, 144 link, 74 olası duyuru"
     },
     "mevka": {
       "ok": false,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-25",
       "found": 115,
-      "diag": "/ -> HTTP 200, 913139 byte HTML, 259 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 913175 byte HTML, 259 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
@@ -233,7 +233,7 @@
       "ok": true,
       "checked": "2026-12-25",
       "found": 349,
-      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213230 byte HTML, 579 link, 384 olası duyuru"
+      "diag": "/TR-9857/duyurular.html -> HTTP 404 | /duyurular -> HTTP 404 | / -> HTTP 200, 213260 byte HTML, 579 link, 384 olası duyuru"
     },
     "tarim_orman": {
       "ok": false,
@@ -35937,6 +35937,55 @@
       "on_tarihler": [],
       "source": "Sivil Düşün AB Programı",
       "source_id": "sivil_dusun",
+      "first_seen": "2026-12-25"
+    },
+    "https://ufukavrupa.org.tr/tr/haberler/futurefoods-2026-cagrisi-basvurulari-sona-ermeden-ulusal-bilgilendirme-semineri": {
+      "title": "FutureFoodS 2026 Çağrısı Başvuruları Sona Ermeden Ulusal Bilgilendirme Semineri Kayıtlarını İncelemeyi Unutmayınız!",
+      "url": "https://ufukavrupa.org.tr/tr/haberler/futurefoods-2026-cagrisi-basvurulari-sona-ermeden-ulusal-bilgilendirme-semineri",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Ufuk Avrupa (Horizon Europe) Türkiye Ulusal Koordinasyon Ofisi",
+      "source_id": "horizon_avrupa",
+      "first_seen": "2026-12-25"
+    },
+    "https://www.sivildusun.net/yerel-guclenmeye-destek-fonu-iv-icin-basvurular-acildi/": {
+      "title": "Yerel Güçlenmeye Destek Fonu IV için başvurular açıldı",
+      "url": "https://www.sivildusun.net/yerel-guclenmeye-destek-fonu-iv-icin-basvurular-acildi/",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Sivil Düşün AB Programı",
+      "source_id": "sivil_dusun",
+      "first_seen": "2026-12-25"
+    },
+    "https://www.ktb.gov.tr/TR-481366/tc-kultur-ve-turizm-bakanligi-doner-sermaye-isletmesi-merkez-mudurlugu-7-sozlesmeli-personel-alimi-hakkinda-duyuru.html": {
+      "title": "T.C. KÜLTÜR VE TURİZM BAKANLIĞI DÖNER SERMAYE İŞLETMESİ MERKEZ MÜDÜRLÜĞÜ 7 SÖZLEŞMELİ PERSONEL ALIMI HAKKINDA DUYURU",
+      "url": "https://www.ktb.gov.tr/TR-481366/tc-kultur-ve-turizm-bakanligi-doner-sermaye-isletmesi-merkez-mudurlugu-7-sozlesmeli-personel-alimi-hakkinda-duyuru.html",
+      "date": "2026-12-25",
+      "on_tarihler": [],
+      "source": "Kültür ve Turizm Bakanlığı",
+      "source_id": "ktb",
+      "first_seen": "2026-12-25"
+    },
+    "https://www.dogaka.gov.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani/865": {
+      "title": "202618ARALIKT.C. İpekyolu Kalkınma Ajansı Personel Alım İlanı18.12.2026 | 15:00",
+      "url": "https://www.dogaka.gov.tr/duyuru/t-c-ipekyolu-kalkinma-ajansi-personel-alim-ilani/865",
+      "date": "2026-12-18",
+      "on_tarihler": [
+        "2026-12-18"
+      ],
+      "source": "DOĞAKA (Doğu Akdeniz Kalkınma Ajansı)",
+      "source_id": "dogaka",
+      "first_seen": "2026-12-25"
+    },
+    "https://www.dogaka.gov.tr/duyuru/t-c-dicle-kalkinma-ajansi-personel-alim-ilani/864": {
+      "title": "202617ARALIKT.C. DİCLE KALKINMA AJANSI PERSONEL ALIM İLANI17.12.2026 | 11:28",
+      "url": "https://www.dogaka.gov.tr/duyuru/t-c-dicle-kalkinma-ajansi-personel-alim-ilani/864",
+      "date": "2026-12-17",
+      "on_tarihler": [
+        "2026-12-17"
+      ],
+      "source": "DOĞAKA (Doğu Akdeniz Kalkınma Ajansı)",
+      "source_id": "dogaka",
       "first_seen": "2026-12-25"
     }
   }
