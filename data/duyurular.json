@@ -56,10 +56,10 @@
       "diag": "/ -> HTTP 200, 769977 byte HTML, 120 link, 82 olası duyuru"
     },
     "sivil_dusun": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 25,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 154201 byte HTML, 92 link, 28 olası duyuru"
+      "found": 0,
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "stgm": {
       "ok": false,
@@ -86,10 +86,10 @@
       "diag": "/ajans-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "izka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 16,
-      "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "bebka": {
       "ok": false,
@@ -104,10 +104,10 @@
       "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
     },
     "cka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 20,
-      "diag": "/tr/guncel-destekler -> HTTP 200, 37147 byte HTML, 106 link, 45 olası duyuru"
+      "found": 0,
+      "diag": "/tr/guncel-destekler -> HTTP 200, 11994 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "baka": {
       "ok": false,
@@ -116,34 +116,34 @@
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "dogaka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 76,
-      "diag": "/destekler/destekler -> HTTP 200, 45652 byte HTML, 185 link, 112 olası duyuru"
+      "found": 0,
+      "diag": "/destekler/destekler -> HTTP 200, 12093 byte HTML, 0 link, 0 olası duyuru | /medya/guncel-duyurular -> HTTP 200, 12092 byte HTML, 0 link, 0 olası duyuru"
     },
     "mevka": {
       "ok": false,
       "checked": "2026-12-26",
       "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> HTTP 404"
+      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 12058 byte HTML, 0 link, 0 olası duyuru"
     },
     "oka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 45,
-      "diag": "/ -> HTTP 200, 124470 byte HTML, 282 link, 64 olası duyuru"
+      "found": 0,
+      "diag": "/ -> HTTP 200, 12119 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12004 byte HTML, 0 link, 0 olası duyuru"
     },
     "doka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 21,
-      "diag": "/acik-destekler -> HTTP 404 | /destekler -> HTTP 404 | / -> HTTP 200, 236773 byte HTML, 134 link, 53 olası duyuru"
+      "found": 0,
+      "diag": "/acik-destekler -> HTTP 200, 12006 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12065 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12076 byte HTML, 0 link, 0 olası duyuru"
     },
     "oran": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 77,
-      "diag": "/destekler -> HTTP 404 | /duyurular -> HTTP 200, 108164 byte HTML, 184 link, 120 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> HTTP 200, 12024 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12024 byte HTML, 0 link, 0 olası duyuru"
     },
     "marka": {
       "ok": false,
@@ -164,10 +164,10 @@
       "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/basvurusu-devam-eden-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "ika": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 2,
-      "diag": "/destekler -> HTTP 200, 270690 byte HTML, 315 link, 226 olası duyuru | /duyurular -> HTTP 200, 37149 byte HTML, 120 link, 61 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> HTTP 200, 11992 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12038 byte HTML, 0 link, 0 olası duyuru"
     },
     "trakyaka": {
       "ok": false,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-26",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262682 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262639 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
@@ -188,10 +188,10 @@
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "kuzka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 115,
-      "diag": "/ -> HTTP 200, 913121 byte HTML, 259 link, 144 olası duyuru"
+      "found": 0,
+      "diag": "/ -> HTTP 200, 12029 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12090 byte HTML, 0 link, 0 olası duyuru"
     },
     "kudaka": {
       "ok": false,
@@ -206,10 +206,10 @@
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "daka": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 28,
-      "diag": "/destekler -> HTTP 200, 51353 byte HTML, 72 link, 49 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> HTTP 200, 11948 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11998 byte HTML, 0 link, 0 olası duyuru"
     },
     "fka": {
       "ok": false,
@@ -218,10 +218,10 @@
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "dika": {
-      "ok": true,
+      "ok": false,
       "checked": "2026-12-26",
-      "found": 27,
-      "diag": "/destekler -> HTTP 200, 58243 byte HTML, 161 link, 61 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> HTTP 200, 12125 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12009 byte HTML, 0 link, 0 olası duyuru"
     },
     "bakka": {
       "ok": true,
@@ -283,7 +283,7 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2026-12-26T12:49:22Z",
+    "checked_at": "2026-12-26T19:28:59Z",
     "pending_count": 2870
   },
   "items": {
