@@ -5,7 +5,7 @@
       "ok": true,
       "checked": "2026-12-30",
       "found": 3,
-      "diag": "/destekler -> HTTP 200, 605307 byte HTML, 29 link, 23 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 605323 byte HTML, 29 link, 23 olası duyuru"
     },
     "teknofest": {
       "ok": true,
@@ -29,13 +29,13 @@
       "ok": true,
       "checked": "2026-12-30",
       "found": 1,
-      "diag": "/site/tr/genel/destekler -> HTTP 200, 75268 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 67268 byte HTML, 132 link, 1 olası duyuru"
+      "diag": "/site/tr/genel/destekler -> HTTP 200, 73919 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 67268 byte HTML, 132 link, 1 olası duyuru"
     },
     "tubitak": {
       "ok": true,
       "checked": "2026-12-30",
       "found": 18,
-      "diag": "/tr/duyuru -> HTTP 200, 94139 byte HTML, 212 link, 18 olası duyuru"
+      "diag": "/tr/duyuru -> HTTP 200, 93984 byte HTML, 212 link, 18 olası duyuru"
     },
     "ticaret_bakanligi": {
       "ok": true,
@@ -179,7 +179,7 @@
       "ok": true,
       "checked": "2026-12-30",
       "found": 80,
-      "diag": "/destekler -> HTTP 200, 262639 byte HTML, 165 link, 83 olası duyuru"
+      "diag": "/destekler -> HTTP 200, 262682 byte HTML, 165 link, 83 olası duyuru"
     },
     "ahika": {
       "ok": false,
@@ -191,7 +191,7 @@
       "ok": true,
       "checked": "2026-12-30",
       "found": 115,
-      "diag": "/ -> HTTP 200, 916215 byte HTML, 260 link, 144 olası duyuru"
+      "diag": "/ -> HTTP 200, 916207 byte HTML, 260 link, 144 olası duyuru"
     },
     "kudaka": {
       "ok": false,
@@ -245,7 +245,7 @@
       "ok": true,
       "checked": "2026-12-30",
       "found": 22,
-      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54822 byte HTML, 106 link, 59 olası duyuru"
+      "diag": "/Haberler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /Duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> HTTP 200, 54884 byte HTML, 106 link, 59 olası duyuru"
     }
   },
   "items": {
@@ -36348,6 +36348,26 @@
       "on_tarihler": [],
       "source": "OKA (Orta Karadeniz Kalkınma Ajansı)",
       "source_id": "oka",
+      "first_seen": "2026-12-30"
+    },
+    "https://tubitak.gov.tr/tr/duyuru/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclari-aciklandi": {
+      "title": "TÜBİTAK BiGG Yatırım 2026 Yılı 2. Çağrısı Sonuçları Açıklandı",
+      "url": "https://tubitak.gov.tr/tr/duyuru/tubitak-bigg-yatirim-2026-yili-2-cagrisi-sonuclari-aciklandi",
+      "date": null,
+      "on_tarihler": [],
+      "source": "TÜBİTAK",
+      "source_id": "tubitak",
+      "first_seen": "2026-12-30"
+    },
+    "https://www.gsb.gov.tr/tr/haber-detay/306156-bakan-bak-sampiyon-vakifbank-ile-finalist-eczacibasi-peron-istanbulu-tebrik-etti": {
+      "title": "BAKAN BAK ŞAMPİYON VAKIFBANK İLE FİNALİST ECZACIBAŞI PERON İSTANBUL’U TEBRİK ETTİ14.12.2026",
+      "url": "https://www.gsb.gov.tr/tr/haber-detay/306156-bakan-bak-sampiyon-vakifbank-ile-finalist-eczacibasi-peron-istanbulu-tebrik-etti",
+      "date": "2026-12-14",
+      "on_tarihler": [
+        "2026-12-14"
+      ],
+      "source": "Gençlik ve Spor Bakanlığı",
+      "source_id": "gsb",
       "first_seen": "2026-12-30"
     }
   }
