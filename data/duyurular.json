@@ -2,10 +2,10 @@
   "last_updated": "2027-01-01",
   "source_status": {
     "ka_gov": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 3,
-      "diag": "/destekler -> HTTP 200, 605448 byte HTML, 29 link, 23 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "teknofest": {
       "ok": true,
@@ -23,13 +23,13 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/gelismis-arama -> HTTP 200, 3855 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 3623 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/gelismis-arama -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "kosgeb": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 1,
-      "diag": "/site/tr/genel/destekler -> HTTP 200, 73919 byte HTML, 91 link, 1 olası duyuru | /site/tr/genel/duyurular -> HTTP 200, 66260 byte HTML, 131 link, 1 olası duyuru"
+      "found": 0,
+      "diag": "/site/tr/genel/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /site/tr/genel/duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "tubitak": {
       "ok": true,
@@ -44,10 +44,10 @@
       "diag": "/destekler -> hata: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | /duyurular -> hata: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     "ua_erasmus": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 52,
-      "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> HTTP 200, 91101 byte HTML, 210 link, 151 olası duyuru"
+      "found": 0,
+      "diag": "/anasayfa/icerikler/teklif-cagrilari-ve-rehberler/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /haber/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "unesco_turkiye": {
       "ok": true,
@@ -59,7 +59,7 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "diag": "/kategori/fon-hibe-destek-duyurulari/ -> HTTP 200, 12048 byte HTML, 0 link, 0 olası duyuru"
     },
     "stgm": {
       "ok": false,
@@ -71,7 +71,7 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/ihaleler -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /ihaleler (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | /duyurular -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: /duyurular (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)'))) | / -> hata: HTTPSConnectionPool(host='www.cfcu.gov.tr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1018)')))"
+      "diag": "/ihaleler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "istka": {
       "ok": false,
@@ -86,10 +86,10 @@
       "diag": "/ajans-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "izka": {
-      "ok": false,
+      "ok": true,
       "checked": "2027-01-01",
-      "found": 0,
-      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
+      "found": 16,
+      "diag": "/destekler -> HTTP 200, 75783 byte HTML, 56 link, 21 olası duyuru"
     },
     "bebka": {
       "ok": false,
@@ -98,16 +98,16 @@
       "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "karacadag": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 19,
-      "diag": "/destekler/ -> HTTP 200, 48798 byte HTML, 54 link, 30 olası duyuru"
+      "found": 0,
+      "diag": "/destekler/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "cka": {
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/tr/guncel-destekler -> HTTP 200, 12106 byte HTML, 0 link, 0 olası duyuru | /tr/guncel-destek -> HTTP 200, 11987 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/tr/guncel-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /tr/guncel-destek -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "baka": {
       "ok": false,
@@ -119,31 +119,31 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler/destekler -> HTTP 200, 12071 byte HTML, 0 link, 0 olası duyuru | /medya/guncel-duyurular -> HTTP 200, 12106 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /medya/guncel-duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "mevka": {
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler/guncel-destek-programlari -> HTTP 200, 12055 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler/guncel-destek-programlari -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "oka": {
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/ -> HTTP 200, 12057 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12030 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "doka": {
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/acik-destekler -> HTTP 200, 12034 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12005 byte HTML, 0 link, 0 olası duyuru | / -> HTTP 200, 12017 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/acik-destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "oran": {
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler -> HTTP 200, 11993 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12000 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "marka": {
       "ok": false,
@@ -167,7 +167,7 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler -> HTTP 200, 12063 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12042 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "trakyaka": {
       "ok": false,
@@ -176,10 +176,10 @@
       "diag": "/tr/33286/DESTEKLER -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "zafer": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 80,
-      "diag": "/destekler -> HTTP 200, 262639 byte HTML, 165 link, 83 olası duyuru"
+      "found": 0,
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "ahika": {
       "ok": false,
@@ -191,7 +191,7 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/ -> HTTP 200, 12032 byte HTML, 0 link, 0 olası duyuru | /destekler -> HTTP 200, 12070 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/ -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "kudaka": {
       "ok": false,
@@ -209,7 +209,7 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler -> HTTP 200, 12019 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 11973 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "fka": {
       "ok": false,
@@ -221,13 +221,13 @@
       "ok": false,
       "checked": "2027-01-01",
       "found": 0,
-      "diag": "/destekler -> HTTP 200, 12024 byte HTML, 0 link, 0 olası duyuru | /duyurular -> HTTP 200, 12113 byte HTML, 0 link, 0 olası duyuru"
+      "diag": "/destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "bakka": {
-      "ok": true,
+      "ok": false,
       "checked": "2027-01-01",
-      "found": 34,
-      "diag": "/duyurular -> HTTP 200, 294762 byte HTML, 108 link, 68 olası duyuru"
+      "found": 0,
+      "diag": "/duyurular -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | /destekler -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi) | / -> ZAMAN AŞIMI (20sn içinde yanıt gelmedi)"
     },
     "ktb": {
       "ok": false,
@@ -239,7 +239,7 @@
       "ok": true,
       "checked": "2027-01-01",
       "found": 69,
-      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16181 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 392795 byte HTML, 286 link, 212 olası duyuru"
+      "diag": "/Haberler -> HTTP 404 | /Duyuru -> HTTP 200, 16181 byte HTML, 4 link, 2 olası duyuru | / -> HTTP 200, 393059 byte HTML, 286 link, 212 olası duyuru"
     },
     "gsb": {
       "ok": true,
@@ -283,8 +283,8 @@
   "ai_status": {
     "provider": null,
     "quota_exceeded": false,
-    "checked_at": "2027-01-01T14:53:22Z",
-    "pending_count": 2913
+    "checked_at": "2027-01-01T21:56:54Z",
+    "pending_count": 2914
   },
   "items": {
     "https://ka.gov.tr/kalkinma-ajanslari": {
@@ -42435,6 +42435,16 @@
       "source": "Gençlik ve Spor Bakanlığı",
       "source_id": "gsb",
       "first_seen": "2026-12-31",
+      "olasi_tur": "belirsiz"
+    },
+    "https://www.tarimorman.gov.tr/Haber/7481/Vatandaslarimizin-Beyaz-Et-Tedariki-Konusunda-Endise-Duymasini-Gerektiren-Bir-Durum-Bulunmuyor": {
+      "title": "VATANDAŞLARIMIZIN BEYAZ ET TEDARİKİ KONUSUNDA ENDİŞE DUYMASINI GEREKTİREN BİR DURUM BULUNMUYOR",
+      "url": "https://www.tarimorman.gov.tr/Haber/7481/Vatandaslarimizin-Beyaz-Et-Tedariki-Konusunda-Endise-Duymasini-Gerektiren-Bir-Durum-Bulunmuyor",
+      "date": null,
+      "on_tarihler": [],
+      "source": "Tarım ve Orman Bakanlığı",
+      "source_id": "tarim_orman",
+      "first_seen": "2027-01-01",
       "olasi_tur": "belirsiz"
     }
   }
